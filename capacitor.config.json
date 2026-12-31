@@ -1,0 +1,6 @@
+{
+  "appId": "in.commfree.app",
+  "appName": "Commfree",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
